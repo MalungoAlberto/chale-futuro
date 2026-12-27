@@ -2,7 +2,7 @@
 
 *O lugar onde o meu futuro começa.*
 
-Página 3D navegável do chalé: vista por fora e por dentro, casa aberta em corte, dia, entardecer e noite, com luzes que acendem e apagam.
+Página com as casas do projeto: escolha da casa, maquete 3D por andares, fotos realistas dos ambientes e passeio livre, de manhã, ao entardecer e à noite. A casa estreita entra em seguida.
 
 **Abrir a página:** https://malungoalberto.github.io/chale-futuro/
 
