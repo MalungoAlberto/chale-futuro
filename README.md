@@ -2,7 +2,7 @@
 
 *O lugar onde o meu futuro começa.*
 
-Página com as casas do projeto: escolha da casa, maquete 3D por andares, fotos realistas dos ambientes e passeio livre, de manhã, ao entardecer e à noite. A casa estreita entra em seguida.
+Página com as duas casas do projeto, o Chalé Futuro e a Casa Estreita. Cada uma tem maquete 3D por andares, fotos realistas dos ambientes e passeio livre, de manhã, ao entardecer e à noite.
 
 **Abrir a página:** https://malungoalberto.github.io/chale-futuro/
 
