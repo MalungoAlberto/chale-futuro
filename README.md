@@ -1,9 +1,7 @@
-# Chalé Futuro
+# House Projects
 
-*O lugar onde o meu futuro começa.*
+Site com dois projetos de casas, o Chalé Futuro e a Casa Estreita: filme de abertura, fotos realistas dos ambientes de manhã, ao entardecer e à noite, plantas e passeio por dentro.
 
-Página 3D navegável do chalé: vista por fora e por dentro, casa aberta em corte, dia, entardecer e noite, com luzes que acendem e apagam.
+**Abrir o site:** https://malungoalberto.github.io/chale-futuro/
 
-**Abrir a página:** https://malungoalberto.github.io/chale-futuro/
-
-- `index.html`: a página completa, em um único arquivo.
+- `index.html`, `site.js`, `dados/`, `fotos/` e `casas/`: o site.
